@@ -51,6 +51,14 @@ window.SITE={
    "abbr": "Common Service Data Model",
    "img": "assets/servicenow-data-foundations.png",
    "url": "https://www.credly.com/badges/7add255d-192f-43ce-9f97-c411e505c777/public_url"
+  },
+  {
+   "name": "Microsoft 365 Certified: Copilot and Agent Administration Fundamentals",
+   "abbr": "Fundamentals",
+   "issuer": "Microsoft",
+   "verify": "Verify on Microsoft Learn",
+   "img": "assets/microsoft-365-copilot-fundamentals.svg",
+   "url": "https://learn.microsoft.com/api/credentials/share/en-us/QalbeKazmi-3090/D1D8D15BF2A0CB54?sharingId=3DF8C3531D693E0E"
   }
  ],
  "experience": [

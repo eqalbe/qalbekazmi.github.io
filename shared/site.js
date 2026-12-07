@@ -116,13 +116,13 @@
     const a = el('article', 'cert reveal');
     const link = el('a', 'cert-badge');
     link.href = c.url; link.target = '_blank'; link.rel = 'noopener noreferrer';
-    link.setAttribute('aria-label', 'Verify ' + c.name + ' on Credly (opens in a new tab)');
-    const img = el('img'); img.src = c.img; img.alt = 'ServiceNow ' + c.name + ' badge'; img.width = 112; img.height = 112; img.loading = 'lazy';
+    link.setAttribute('aria-label', (c.verify || 'Verify on Credly').replace('Verify', 'Verify ' + c.name + ' on') + ' (opens in a new tab)');
+    const img = el('img'); img.src = c.img; img.alt = (c.issuer ? '' : 'ServiceNow ') + c.name + ' badge'; img.width = 112; img.height = 112; img.loading = 'lazy';
     link.append(img);
     const body = el('div', 'cert-body');
     const h = el('h3', null, c.name + ' '); h.append(el('span', null, '(' + c.abbr + ')'));
-    const v = el('a', 'cert-link', 'Verify on Credly ↗'); v.href = c.url; v.target = '_blank'; v.rel = 'noopener noreferrer';
-    body.append(el('p', 'cert-issuer', 'ServiceNow'), h, v);
+    const v = el('a', 'cert-link', (c.verify || 'Verify on Credly') + ' ↗'); v.href = c.url; v.target = '_blank'; v.rel = 'noopener noreferrer';
+    body.append(el('p', 'cert-issuer', c.issuer || 'ServiceNow'), h, v);
     a.append(link, body);
     certs.append(a);
   });
